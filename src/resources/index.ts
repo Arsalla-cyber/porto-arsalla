@@ -2,7 +2,6 @@
 export {
   person,
   social,
-  newsletter,
   home,
   about,
   blog,
@@ -12,7 +11,6 @@ export {
 
 export {
   display,
-  newsletterForm,
   routes,
   protectedRoutes,
   baseURL,

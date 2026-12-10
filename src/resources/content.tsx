@@ -1,22 +1,16 @@
-import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/types";
+import { About, Blog, Gallery, Home, Person, Social, Work } from "@/types";
 import { Line, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
+  firstName: "Arsalla",
+  lastName: "Sintaka",
+  name: `Arsalla Jumanuar Sintaka`,
+  role: "Frontend Engineer || UI/UX Designer",
   avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
+  email: "arsalajumanuar@gmail.com",
   location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
   locale: "en", // BCP 47 language tag for the HTML lang attribute, e.g., 'en', 'ja', 'zh-TW'
-};
-
-const newsletter: Newsletter = {
-  display: true,
-  title: <>Subscribe to {person.firstName}'s Newsletter</>,
-  description: <>My weekly newsletter about creativity and engineering</>,
 };
 
 const social: Social = [
@@ -32,7 +26,7 @@ const social: Social = [
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/arsallajumanuar/",
     essential: true,
   },
   {
@@ -61,15 +55,15 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  headline: <>Welcome to {person.firstName}'s Portfolio</>,
   featured: {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">Cakrawala</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+          Student
         </Text>
       </Row>
     ),
@@ -77,11 +71,7 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm {person.firstName}, a {person.role.toLowerCase()} at{" "}
-      <Text as="span" size="xl" weight="strong">
-        ONCE UI
-      </Text>
-      , where I craft intuitive <br /> user experiences. After hours, I build my own projects.
+      Computer Science undergraduate with practical experience in Frontend,  UI/UX Design and Functional ERP.
     </>
   ),
 };
@@ -119,18 +109,22 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "PT CTECH ERP INDONESIA",
+        timeframe: "Feb 2026 - Aug 2026",
+        role: "Assistant Functional ERP Odoo",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            ERP Training & Curriculum Development: Developed interactive training decks and structured assessments covering core Odoo modules including Inventory, Accounting, CRM, Sales, Purchasing, Point of Sale (POS), and Manufacturing featuring 5 quiz topics per module with 5 varied questions each. 
+            Utilized Microsoft PowerPoint to educate prospective users and evaluate system comprehension. 
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Technical Documentation & Data Onboarding: Authored a comprehensive user manual book detailing automated company data import workflows and error-troubleshooting guides for Odoo end users. 
+            Utilized hands-on functional testing across multiple Odoo modules to streamline data migration and minimize user input errors. 
           </>,
+          <>
+            Database Migration & System Operations: Executed cross-server database migrations across Odoo versions 17, 18, and 19 into newly provisioned server environments. 
+            Utilized Termux CLI tools to ensure smooth database transfers and uninterrupted system readiness. 
+          </>
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
@@ -143,21 +137,35 @@ const about: About = {
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Wadah Kerja – Cakrawala University's Project",
+        timeframe: "2024",
+        role: "UI/UX Designer, Prototyping ",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            End-to-End UI/UX Design: Designed a LinkedIn-inspired professional networking and recruitment web platform featuring applicant profiles, portfolio showcases, and job-seeking workflows from low-fidelity wireframes to high-fidelity interactive prototypes. 
+            Utilized Figma to deliver developer-ready designs for front-end implementation. 
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            User-Centered Design Process: Applied the 5-stage Design Thinking framework (Empathize, Define, Ideate, Prototype, and Test) to structure intuitive navigation and validate interface usability for both job seekers and recruiters. 
           </>,
+          
         ],
         images: [],
       },
+      {
+        company: "3D Animation Course - Cakrawala University",
+        timeframe: "2024",
+        role: "Frontend Engineer, UI/UX Designer",
+        achievements: [
+          <>
+            3D Character Blocking & Pacing: Developed foundational character movement and subtle motion sequences using capsule-based character rigs to establish scene timing and narrative flow. Utilized Blender’s Timeline editor to keyframe poses and validate story alignment during the pre-production blocking phase. 
+          </>,
+          
+        ],
+        images: [],
+      },
+      
+
     ],
   },
   studies: {
@@ -165,12 +173,12 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "Cakrawala University",
+        description: <>Undergraduate in Computer Science.</>,
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Ponpes Modern Al-Ikhlash",
+        description: <>2018 - 2024</>,
       },
     ],
   },
@@ -303,4 +311,4 @@ const gallery: Gallery = {
   ],
 };
 
-export { person, social, newsletter, home, about, blog, work, gallery };
+export { person, social, home, about, blog, work, gallery };

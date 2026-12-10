@@ -119,14 +119,6 @@ export type EffectsConfig = {
 };
 
 /**
- * Newsletter signup form, backed by an Aveiro embed form.
- */
-export type NewsletterFormConfig = {
-  aveiroEmbedId: string;
-  effects: EffectsConfig;
-};
-
-/**
  * Schema data for SEO/meta tags.
  */
 export type SchemaConfig = {
@@ -169,7 +161,6 @@ export type SocialSharingConfig = {
  */
 export type OnceUIConfig = {
   display: DisplayConfig;
-  newsletterForm: NewsletterFormConfig;
   routes: RoutesConfig;
   protectedRoutes: ProtectedRoutesConfig;
   baseURL: string;
