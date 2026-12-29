@@ -1,4 +1,4 @@
-import { getPosts } from "@/utils/utils";
+import { getBlogPosts } from "@/utils/content";
 import { baseURL, blog, person } from "@/resources";
 import { NextResponse } from "next/server";
 
@@ -6,7 +6,7 @@ import { NextResponse } from "next/server";
 export const dynamic = "force-static";
 
 export async function GET() {
-  const posts = getPosts(["src", "app", "blog", "posts"]);
+  const posts = getBlogPosts();
 
   // Sort posts by date (newest first)
   const sortedPosts = posts.sort((a, b) => {

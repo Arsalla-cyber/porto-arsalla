@@ -11,6 +11,7 @@ import {
   HiOutlineEyeSlash,
   HiOutlineDocument,
   HiOutlineGlobeAsiaAustralia,
+  HiOutlinePhone,
   HiOutlineRocketLaunch,
 } from "react-icons/hi2";
 
@@ -43,6 +44,7 @@ export const iconLibrary = {
   arrowUpRight: HiArrowUpRight,
   arrowRight: HiArrowRight,
   email: HiEnvelope,
+  phone: HiOutlinePhone,
   globe: HiOutlineGlobeAsiaAustralia,
   person: PiUserCircleDuotone,
   grid: PiGridFourDuotone,

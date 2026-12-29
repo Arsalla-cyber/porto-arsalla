@@ -25,6 +25,8 @@ export type Person = {
   email: string;
   /** IANA time zone location */
   location: IANATimeZone;
+  /** Optional human-readable location shown in the UI, defaults to `location` */
+  locationLabel?: string;
   /** Languages spoken */
   languages?: string[];
   /**
@@ -211,10 +213,10 @@ export interface About extends BasePageConfig {
 export interface Blog extends BasePageConfig {}
 
 /**
- * Work/projects page configuration.
- * @description Configuration for the Work/Projects page, including metadata and navigation label.
+ * Experience/projects page configuration.
+ * @description Configuration for the Experience/Projects page, including metadata and navigation label.
  */
-export interface Work extends BasePageConfig {}
+export interface Experience extends BasePageConfig {}
 
 /**
  * Gallery page configuration.

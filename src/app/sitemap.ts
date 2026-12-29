@@ -1,14 +1,14 @@
-import { getPosts } from "@/utils/utils";
+import { getBlogPosts, getProjects } from "@/utils/content";
 import { baseURL, routes as routesConfig } from "@/resources";
 
 export default async function sitemap() {
-  const blogs = getPosts(["src", "app", "blog", "posts"]).map((post) => ({
+  const blogs = getBlogPosts().map((post) => ({
     url: `${baseURL}/blog/${post.slug}`,
     lastModified: post.metadata.publishedAt,
   }));
 
-  const works = getPosts(["src", "app", "work", "projects"]).map((post) => ({
-    url: `${baseURL}/work/${post.slug}`,
+  const experiences = getProjects().map((post) => ({
+    url: `${baseURL}/experience/${post.slug}`,
     lastModified: post.metadata.publishedAt,
   }));
 
@@ -21,5 +21,5 @@ export default async function sitemap() {
     lastModified: new Date().toISOString().split("T")[0],
   }));
 
-  return [...routes, ...blogs, ...works];
+  return [...routes, ...blogs, ...experiences];
 }

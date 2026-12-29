@@ -5,7 +5,7 @@ export {
   home,
   about,
   blog,
-  work,
+  experience,
   gallery,
 } from "./content";
 

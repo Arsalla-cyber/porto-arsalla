@@ -37,7 +37,7 @@ src/resources/content.tsx
 
 **6. Create blog posts / projects**
 ```
-Add a new .mdx file to src/app/blog/posts or src/app/work/projects
+Add a new .mdx file to src/content/blog or src/content/experience
 ```
 
 ### Password-protected pages
@@ -49,7 +49,7 @@ List the paths in `protectedRoutes` in `src/resources/once-ui.config.ts`, then s
 | `PAGE_ACCESS_PASSWORD` | The password visitors enter. |
 | `PAGE_ACCESS_SECRET` | A long random string (for example `openssl rand -base64 32`) that signs the access cookie. Recommended; without it a key derived from the password is used, so changing the password signs everyone out. |
 
-Protection runs on the server: `src/proxy.ts` and the blog and work pages check the signed, HttpOnly cookie that `/api/authenticate` sets (valid for one hour), so a protected page's content is never sent without the password. Password attempts are rate limited per visitor. The page's title, summary and cover still appear in project and post lists.
+Protection runs on the server: `src/proxy.ts` and the blog and experience pages check the signed, HttpOnly cookie that `/api/authenticate` sets (valid for one hour), so a protected page's content is never sent without the password. Password attempts are rate limited per visitor. The page's title, summary and cover still appear in project and post lists.
 
 Magic Portfolio was built with [Once UI](https://once-ui.com) for [Next.js](https://nextjs.org). It requires Node.js 20.9 or later.
 
@@ -74,7 +74,7 @@ Docs available at: [docs.once-ui.com](https://docs.once-ui.com/docs/magic-portfo
 
 ### Content
 - Render sections conditionally based on the content file
-- Enable or disable pages for blog, work, gallery and about / CV
+- Enable or disable pages for blog, experience, gallery and about / CV
 - Generate and display social links automatically
 - Set up password protection for URLs
 - Write math in posts with LaTeX between `$$` signs, rendered with KaTeX
