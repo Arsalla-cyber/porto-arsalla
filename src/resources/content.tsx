@@ -113,7 +113,14 @@ const about: About = {
           "Technical Documentation & Data Onboarding: Authored a comprehensive user manual book detailing automated company data import workflows and error-troubleshooting guides for Odoo end-users. Utilized hands-on functional testing across multiple Odoo modules to streamline data migration and minimize user input errors.",
           "Database Migration & System Operations: Executed cross-server database migrations across Odoo versions 17, 18, and 19 into newly provisioned server environments. Utilized Termux CLI tools to ensure smooth database transfers and uninterrupted system readiness.",
         ],
-        images: [],
+        images: [
+          {
+            src: "/images/projects/project-01/projek-odoo1.png",
+            alt: "Odoo training courses overview — PT CTECH ERP Indonesia",
+            width: 16,
+            height: 9,
+          },
+        ],
       },
       {
         company: "Wadah Kerja (Web Application Project) – Cakrawala University",
